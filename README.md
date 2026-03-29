@@ -1,4 +1,8 @@
-## Hi there 👋
+Hi, I'm Himisha Jain 👋  
+🎓i am a  B.Tech Student (1st Year) at vit bhopal university 
+  my branch is cse with specialization in cybersecurity and digital forensics 
+🌱 Currently learning coding and digital skills  
+🚀 Goal: To build strong technical skills over 4 years
 
 <!--
 **himishajain/himishajain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
